@@ -1,0 +1,19 @@
+# Environment variables (API keys, secrets)
+.env
+
+# OAuth credentials
+credentials.json
+
+# Gmail tokens (auto-generated)
+token.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE folders
+.vscode/
+.idea/
+
+# Cloud Run deployment files (optional)
+Dockerfile
